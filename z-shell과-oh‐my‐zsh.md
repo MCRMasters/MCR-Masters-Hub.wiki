@@ -30,8 +30,8 @@ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | 
 설치 후에 쉘을 재시작.
 
 ## 테마 추천
-[powerlevel10k](https://github.com/romkatv/powerlevel10k)
+[powerlevel10k](https://github.com/romkatv/powerlevel10k) 햄버거는 이걸 씁니다. 설정 자유도도 높고 이쁘고 성능도 좋음.
 
-[starship](https://starship.rs/)
+[starship](https://starship.rs/) rust로 짜서 가장 빠르다고 합니다. 
 
-[spaceship](https://spaceship-prompt.sh/)
+[spaceship](https://spaceship-prompt.sh/) 많이 쓰던데 저는 왜쓰는지 잘 모르겠음.
