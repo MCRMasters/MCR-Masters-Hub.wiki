@@ -31,5 +31,7 @@ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | 
 
 ## 테마 추천
 [powerlevel10k](https://github.com/romkatv/powerlevel10k)
+
 [starship](https://starship.rs/)
+
 [spaceship](https://spaceship-prompt.sh/)
