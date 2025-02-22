@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     %% C4 Styling
     classDef person fill:#08427B,stroke:#073B6F,color:#fff
@@ -29,3 +30,4 @@ graph TD
     class client person
     class gamemgmt,auth,validator,starter system
     class core,game boundary
+```
