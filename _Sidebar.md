@@ -16,3 +16,4 @@
 - [게임 진행 및 종료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EA%B2%8C%EC%9E%84-%EC%A7%84%ED%96%89-%EB%B0%8F-%EC%A2%85%EB%A3%8C-Flow)
 ## etc
 - [참고 자료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%B0%B8%EA%B3%A0%ED%95%98%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EC%9E%90%EB%A3%8C)
+- [Flow 템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/Flow-Template)
