@@ -14,6 +14,7 @@
 - [방 생성/입장](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EB%B0%A9-%EC%83%9D%EC%84%B1-%EC%9E%85%EC%9E%A5-Flow)
 - [게임 시작](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EA%B2%8C%EC%9E%84-%EC%8B%9C%EC%9E%91-Flow)
 - [게임 진행 및 종료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EA%B2%8C%EC%9E%84-%EC%A7%84%ED%96%89-%EB%B0%8F-%EC%A2%85%EB%A3%8C-Flow)
+- [역 검증 함수](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%97%AD-%EA%B2%80%EC%A6%9D-Flow)
 ## etc
 - [참고 자료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%B0%B8%EA%B3%A0%ED%95%98%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EC%9E%90%EB%A3%8C)
 - [Flow 템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/Flow-Template)
