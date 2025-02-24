@@ -26,5 +26,5 @@ flowchart TD
     class B boundary
 ```
 
-참고 링크
+참고 링크 :
 [mermaid 공식홈페이지](https://mermaid.js.org/syntax/flowchart.html)
