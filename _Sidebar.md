@@ -7,7 +7,6 @@
 - [MCR-Masters-Game](https://github.com/MCRMasters/MCR-Masters-Game)
 # 회의록
 - [2025-03-03 MVP 요건 회의](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/2025%E2%80%9003%E2%80%9003-MVP-%EC%9A%94%EA%B1%B4-%ED%9A%8C%EC%9D%98)
-- [템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
 # Develop
 ## Guide
 - [zsh, oh-my-zsh](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/z-shell%EA%B3%BC-oh%E2%80%90my%E2%80%90zsh)
@@ -21,3 +20,4 @@
 ## etc
 - [참고 자료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%B0%B8%EA%B3%A0%ED%95%98%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EC%9E%90%EB%A3%8C)
 - [Flow 템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/Flow-Template)
+- [회의록 템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
