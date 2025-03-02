@@ -1,11 +1,13 @@
 # Home
 - [Home](https://github.com/MCRMasters/MCR-Masters-Hub/wiki)
-# Develop
-## Projects
+# Projects
 - [MCR-Masters-Hub](https://github.com/MCRMasters/MCR-Masters-Hub)
 - [MCR-Masters-Unity](https://github.com/MCRMasters/MCR-Masters-Unity)
 - [MCR-Masters-Core](https://github.com/MCRMasters/MCR-Masters-Core)
 - [MCR-Masters-Game](https://github.com/MCRMasters/MCR-Masters-Game)
+# 회의록
+- [템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
+# Develop
 ## Guide
 - [zsh, oh-my-zsh](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/z-shell%EA%B3%BC-oh%E2%80%90my%E2%80%90zsh)
 - [유니티 빌드 실행 가이드](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%9C%A0%EB%8B%88%ED%8B%B0-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-%EB%B9%8C%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
