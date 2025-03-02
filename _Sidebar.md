@@ -6,6 +6,7 @@
 - [MCR-Masters-Core](https://github.com/MCRMasters/MCR-Masters-Core)
 - [MCR-Masters-Game](https://github.com/MCRMasters/MCR-Masters-Game)
 # 회의록
+- [2025-03-03 MVP 요건 회의](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/2025%E2%80%9003%E2%80%9003-MVP-%EC%9A%94%EA%B1%B4-%ED%9A%8C%EC%9D%98)
 - [템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
 # Develop
 ## Guide
