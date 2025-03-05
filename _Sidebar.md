@@ -18,6 +18,8 @@
 - [zsh, oh-my-zsh](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/z-shell%EA%B3%BC-oh%E2%80%90my%E2%80%90zsh)
 - [유니티 빌드 실행 가이드](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%9C%A0%EB%8B%88%ED%8B%B0-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-%EB%B9%8C%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [참고 자료](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/%EC%B0%B8%EA%B3%A0%ED%95%98%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EC%9E%90%EB%A3%8C)
+# Plan
+- [JIRA 테스트 페이지](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/JIRA-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## Template
 - [Flow 템플릿](https://github.com/MCRMasters/MCR-Masters-Hub/wiki/Flow-Template)
